@@ -28,7 +28,7 @@ const MSG = {
     pass: {
         vacio: 'La contraseña es requerida',
         long: 'Mínimo 8 caracteres',
-        may: 'Al menos una mayúscula',
+        may: 'AL menos una mayúscula',
         num: 'Al menos un número',
         esp: 'Al menos un carácter especial'
     }
@@ -83,6 +83,8 @@ function actualizarCampo(input, errorEl, res) {
         errorEl.classList.add('mostrar');
     }
 }
+
+
 
 function actualizarRequisitos(req) {
     const checks = [

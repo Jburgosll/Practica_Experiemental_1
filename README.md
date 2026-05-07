@@ -14,3 +14,5 @@
 1. Instala la extensión **Live Server**
 2. Abre el proyecto en VS Code
 3. Clic derecho sobre `index.html` → **"Open with Live Server"**
+###
+
